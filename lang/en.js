@@ -43,7 +43,7 @@ const enPublicationsPageData = {
       link: "https://doi.org/10.1007/s10643-026-02117-8",
       github: "",
       download: "",
-      writers: ["Xiong, X., Cao, S., Gao, T., <u>Xu, G.</u> Y., Feng, X., & Li, H."],
+      writers: ["Xiong, X., Cao, S., Gao, T., <u>Xu, G. Y.</u>, Feng, X., & Li, H."],
     },
     {
       title: `Cybersecurity Matters for Primary School Students: A Scoping Review of the Trends, Challenges, and Opportunities`,
