@@ -1,8 +1,8 @@
 const navbarLinks = {
   home: true,
   publications: true,
-  research: true,
-  jobs: true,
+  research: false,
+  jobs: false,
   contact: true,
   cv: true,
   r_state: false, //research statement
