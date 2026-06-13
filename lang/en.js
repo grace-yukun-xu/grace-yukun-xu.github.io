@@ -37,29 +37,65 @@ const enPublicationsPageData = {
 
   type_one_items: [
     {
-      title: `Cybersecurity Matters for Primary School Students: A Scoping Review of the Trends, Challenges, and Opportunities`,
+      title: `Al and digital leadership among Chinese kindergarten principals: A case study of Guangxi`,
       abstract: ``,
-      date: "",
-      link: "https://ieeexplore.ieee.org/document/10977735",
+      date: "2026",
+      link: "https://doi.org/10.1007/s10643-026-02117-8",
       github: "",
       download: "",
-      writers: ["<b>Xu, Y.</b> and Li, H"],
+      writers: ["Xiong, X., Cao, S., Gao, T., <u>Xu, G.</u> Y., Feng, X., & Li, H."],
+    },
+    {
+      title: `Cybersecurity Matters for Primary School Students: A Scoping Review of the Trends, Challenges, and Opportunities`,
+      abstract: ``,
+      date: "2025",
+      link: "https://doi.org/10.1109/TLT.2025.3564610",
+      github: "",
+      download: "",
+      writers: ["<u>Xu, Y.</u> and Li, H."],
     },
   ],
 
-  type_two_title: "Under Review",
+  type_two_title: "Conference Papers and Presentations",
   type_two_items: [
     {
-      title: ``,
-      abstract: ``,
-      date: "",
-      link: "",
+      title: `From hesitant beginners to confident experts: AI literacy among preschool teachers in Guangxi, China`,
+      abstract: `This presentation was conducted as a poster at AERA 2026.`,
+      date: "2026",
+      link: "https://aera26.ipostersessions.com/default.aspx?s=81-14-B6-02-72-12-D2-31-1D-43-48-2A-84-11-86-31&guestview=true",
       github: "",
-      writers: [],
+      writers: ["Xiong, X., Cao, S., Gao, T., Feng, X., <u>Xu, G. Y.</u>, & Li, H."],
+    },
+
+    {
+      title: `Assessing Engagement in Early Literacy Apps: A Rubric for Practitioners and Caregivers`,
+      abstract: `This presentation was conducted as a paper at Graduate Student Research Symposium at University at Buffalo.`,
+      date: "2026",
+      link: "https://drive.google.com/file/d/1J_69OjrZTErXY7n3RD_kK64MwzDYdptv/view?usp=drive_link",
+      github: "",
+      writers: ["<u>Xu, G.</u>"],
+    },
+
+    {
+      title: `Evaluating AI-Supported Early Literacy Applications: A Multi-Domain Rubric`,
+      abstract: `This presentation was conducted as a poster at Graduate Student Research Symposium at University at Buffalo.`,
+      date: "2026",
+      link: "https://drive.google.com/file/d/1hv2ODiaqZ7zy1FFxK7O__RWKLTcxFGoW/view?usp=drive_link",
+      github: "",
+      writers: ["<u>Xu, G.</u>, Krzan, C., Cai Z. J., Johnson, J., & Nawmi, T."],
+    },
+
+    {
+      title: `Teacher Owlet: Supporting pre-service teachers in developing classroom management skills`,
+      abstract: `This presentation was presented as a paper at SWAYWO 2025 at Stanford University.`,
+      date: "2025",
+      link: "https://docs.google.com/presentation/d/1icZ_cudSsJWV2yVj1h7uHgWKpS5I5AjAxXAulb5Q6p4/edit?usp=sharing",
+      github: "",
+      writers: ["<u>Xu, Y.</u>"],
     },
   ],
 
-  type_three_title: "Book Chapters",
+  type_three_title: "", //under review(?)
   type_three_items: [
     {
       title: ``,
@@ -71,17 +107,7 @@ const enPublicationsPageData = {
     },
   ],
 
-  type_four_title: "",
-  type_four_items: [
-    {
-      title: ``,
-      abstract: ``,
-      date: "",
-      link: "",
-      github: "",
-      writers: [],
-    },
-  ],
+  
 };
 
 // ---------- Research page data
