@@ -60,7 +60,7 @@ const enPublicationsPageData = {
   type_two_items: [
     {
       title: `From hesitant beginners to confident experts: AI literacy among preschool teachers in Guangxi, China`,
-      abstract: `This presentation was conducted as a poster at AERA 2026.`,
+      abstract: `This presentation was presented as a poster at AERA 2026.`,
       date: "2026",
       link: "https://aera26.ipostersessions.com/default.aspx?s=81-14-B6-02-72-12-D2-31-1D-43-48-2A-84-11-86-31&guestview=true",
       github: "",
@@ -69,7 +69,7 @@ const enPublicationsPageData = {
 
     {
       title: `Assessing Engagement in Early Literacy Apps: A Rubric for Practitioners and Caregivers`,
-      abstract: `This presentation was conducted as a paper at Graduate Student Research Symposium at University at Buffalo.`,
+      abstract: `This presentation was presented as a paper at Graduate Student Research Symposium at University at Buffalo.`,
       date: "2026",
       link: "https://drive.google.com/file/d/1J_69OjrZTErXY7n3RD_kK64MwzDYdptv/view?usp=drive_link",
       github: "",
@@ -78,7 +78,7 @@ const enPublicationsPageData = {
 
     {
       title: `Evaluating AI-Supported Early Literacy Applications: A Multi-Domain Rubric`,
-      abstract: `This presentation was conducted as a poster at Graduate Student Research Symposium at University at Buffalo.`,
+      abstract: `This presentation was presented as a poster at Graduate Student Research Symposium at University at Buffalo.`,
       date: "2026",
       link: "https://drive.google.com/file/d/1hv2ODiaqZ7zy1FFxK7O__RWKLTcxFGoW/view?usp=drive_link",
       github: "",
