@@ -39,7 +39,7 @@ $(document).ready(function () {
       {
         active: navbarLinks.cv ? true : false,
         title: lang === "fa" ? faNavbarData.cv : "CV",
-        url: "../files/CV_Updated_Jun_2026.pdf",
+        url: "../files/CV_Updated_Dec_2026.pdf",
       },
       {
         active: navbarLinks.r_state ? true : false,
