@@ -159,6 +159,18 @@ $(document).ready(function () {
         : faPublicationsPageData.type_one_items
     );
 
+    document.getElementById("publications_type_three_title").innerHTML =
+      lang === "en"
+        ? enPublicationsPageData.type_three_title
+        : faPublicationsPageData.type_three_title;
+
+    setPublicationData(
+      "publications_type_one_data",
+      lang === "en"
+        ? enPublicationsPageData.type_three_items
+        : faPublicationsPageData.type_three_items
+    );
+    
     document.getElementById("publications_type_two_title").innerHTML =
       lang === "en"
         ? enPublicationsPageData.type_two_title
